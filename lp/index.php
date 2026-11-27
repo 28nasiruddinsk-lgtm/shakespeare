@@ -783,7 +783,7 @@
         </section>
 
         <!-- Footer -->
-        <footer><div class="container"><p>&copy; 2026 The Shakespeare Publishing House. All rights reserved.</p><a href="https://theshakespearepublishinghouse.com/Terms-and-conditions.php">Terms and Conditions</a><a href="https://theshakespearepublishinghouse.com/Privacy-Policy.php">Privacy Policy</a></div></footer>
+        <footer><div class="container"><p>&copy; 2026 The Shakespeare Publishing House. All rights reserved.</p><p>1405 New York Ave, Huntington Station, NY 11746, United States</p><a href="https://theshakespearepublishinghouse.com/Terms-and-conditions.php">Terms and Conditions</a><a href="https://theshakespearepublishinghouse.com/Privacy-Policy.php">Privacy Policy</a></div></footer>
     </main>
 
     <!-- Floating Contact Tab -->

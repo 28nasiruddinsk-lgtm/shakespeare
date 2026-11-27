@@ -274,7 +274,7 @@
             <div class="contact-section">
                 <div class="company-name">The Shakespeare Publishing House</div>
                 <div class="contact-block">
-                    <span class="address-line">Rockefeller Plaza, 14th Floor - Suite 1405, New York, NY, 10111, United States</span>
+                    <span class="address-line">1405 New York Ave, Huntington Station, NY 11746, United States</span>
                     <span><span class="label">Email:</span> <a href="mailto:info@theshakespearepublishinghouse.com">info@theshakespearepublishinghouse.com</a></span>
                     <span><span class="label">Phone:</span> <a href="tel:+16463893047">+1 646 389 3047</a></span>
                 </div>
