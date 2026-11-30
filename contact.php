@@ -18,6 +18,7 @@ include __DIR__ . '/includes/layout/header.php';
         <h2>Shakespeare Publishing House</h2>
         <a href="mailto:<?= e(SITE_EMAIL); ?>"><?= e(SITE_EMAIL); ?></a>
         <a href="tel:<?= e(SITE_PHONE_TEL); ?>"><?= e(SITE_PHONE); ?></a>
+        <address><?= e(SITE_ADDRESS_2); ?></address>
         <address><?= e(SITE_ADDRESS); ?></address>
         <p class="contact-hours">Mon &ndash; Fri, 9 AM &ndash; 6 PM (Eastern)</p>
         <a class="btn btn-green" href="tel:<?= e(SITE_PHONE_TEL); ?>">Call Now</a>

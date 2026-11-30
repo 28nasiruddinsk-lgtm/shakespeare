@@ -21,7 +21,7 @@ include __DIR__ . '/includes/layout/header.php';
 
   <?php
     faq_section([
-      ['Where is Shakespeare Publishing House located?', 'We are at 1405 New York Ave, Huntington Station, NY 11746, United States, and we work with authors worldwide online.'],
+      ['Where is Shakespeare Publishing House located?', 'We have two offices: Rockefeller Plaza, 14th Floor - Suite 1405, New York, NY 10111, and 1405 New York Ave, Huntington Station, NY 11746, United States. We work with authors worldwide online.'],
       ['What kinds of books do you publish?', "Fiction, memoir, business and self-help books, faith-based titles, children's books and ebooks, in print, ebook and audiobook formats."],
     ], 'About Shakespeare Publishing House');
 

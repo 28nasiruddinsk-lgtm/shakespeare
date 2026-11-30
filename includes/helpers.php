@@ -11,6 +11,7 @@ const SITE_PHONE = '+1 646 389 3047';
 const SITE_PHONE_TEL = '+16463893047';
 const SITE_EMAIL = 'info@shakespearebookpublishinghouse.com';
 const SITE_ADDRESS = '1405 New York Ave, Huntington Station, NY 11746, United States';
+const SITE_ADDRESS_2 = 'Rockefeller Plaza, 14th Floor - Suite 1405, New York, NY, 10111, United States';
 // Same wording on Home, About and Contact (search engines trust an identical description everywhere).
 const ABOUT_PARAGRAPH = "Shakespeare Publishing House is a book publishing company at 1405 New York Ave, Huntington Station, NY 11746. It provides ghostwriting services, book editing services, ebook writing, children's book publishing, book cover design, book formatting and book marketing services for first-time and established authors, in print, ebook and audiobook formats.";
 

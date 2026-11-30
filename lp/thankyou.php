@@ -145,7 +145,7 @@
     </div>
     </main>
 
-    <footer><div class="container"><p>&copy; 2026 The Shakespeare Publishing House. All rights reserved.</p><p>1405 New York Ave, Huntington Station, NY 11746, United States</p><a href="https://theshakespearepublishinghouse.com/Terms-and-conditions.php">Terms and Conditions</a><a href="https://theshakespearepublishinghouse.com/Privacy-Policy.php">Privacy Policy</a></div></footer>
+    <footer><div class="container"><p>&copy; 2026 The Shakespeare Publishing House. All rights reserved.</p><p>Rockefeller Plaza, 14th Floor - Suite 1405, New York, NY, 10111, United States &middot; 1405 New York Ave, Huntington Station, NY 11746, United States</p><a href="https://theshakespearepublishinghouse.com/Terms-and-conditions.php">Terms and Conditions</a><a href="https://theshakespearepublishinghouse.com/Privacy-Policy.php">Privacy Policy</a></div></footer>
 </body>
 
  <script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=eb0092bd-b6da-4958-9379-b51e54268e92"></script>

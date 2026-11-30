@@ -13,6 +13,7 @@
         <div class="contact-detail-list" aria-label="Contact details">
           <a href="mailto:<?= e(SITE_EMAIL); ?>"><?= e(SITE_EMAIL); ?></a>
           <a href="tel:<?= e(SITE_PHONE_TEL); ?>"><?= e(SITE_PHONE); ?></a>
+          <address><?= e(SITE_ADDRESS_2); ?></address>
           <address><?= e(SITE_ADDRESS); ?></address>
         </div>
       </div>

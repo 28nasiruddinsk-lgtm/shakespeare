@@ -32,14 +32,21 @@
   
   <?php
     // Organization + LocalBusiness + WebSite schema, built from the constants in includes/helpers.php.
-    $address = [
+    $address = [[
+      '@type' => 'PostalAddress',
+      'streetAddress' => 'Rockefeller Plaza, 14th Floor, Suite 1405',
+      'addressLocality' => 'New York',
+      'addressRegion' => 'NY',
+      'postalCode' => '10111',
+      'addressCountry' => 'US',
+    ], [
       '@type' => 'PostalAddress',
       'streetAddress' => '1405 New York Ave',
       'addressLocality' => 'Huntington Station',
       'addressRegion' => 'NY',
       'postalCode' => '11746',
       'addressCountry' => 'US',
-    ];
+    ]];
     $sameAs = [
       'https://www.instagram.com/shakespearepublishinghouse/',
       'https://www.youtube.com/@ShakespearePublishingHouse',
